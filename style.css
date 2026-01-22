@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top, #222 0%, #000 70%);
+    font-family: 'Cinzel', serif;
+    color: white;
+    text-align: center;
+}
+
+/* Theater container */
+.theater {
+    padding: 40px;
+}
+
+/* Title styling */
+.theater h1 {
+    font-size: 42px;
+    margin-bottom: 30px;
+    color: gold;
+    text-shadow: 0 0 10px red, 0 0 20px orange;
+}
+
+/* Movie screen */
+.screen {
+    display: inline-block;
+    padding: 20px;
+    border: 8px solid gold;
+    border-radius: 20px;
+    box-shadow: 
+        0 0 20px red,
+        0 0 40px orange,
+        inset 0 0 30px rgb(17, 114, 143);
+    background: #187078;
+}
+
+/* Video styling */
+video {
+    width: 600px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 25px;
+}
+
+button {
+    background: crimson;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 16px;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 0 10px crimson;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: gold;
+    color: black;
+    box-shadow: 0 0 20px gold;
+}
